@@ -1,0 +1,11 @@
+College FAQ
+
+The college offers B.Tech programs in CSE, ECE, EEE and Mechanical Engineering.
+
+The CSE department has an intake of 180 students.
+
+The college library is open from 8 AM to 8 PM on weekdays.
+
+Students can borrow up to 3 books at a time.
+
+The examination cell handles semester examination schedules and results.
